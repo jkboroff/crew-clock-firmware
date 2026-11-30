@@ -1,7 +1,7 @@
 {
-  "version": "1.0.3",
-  "url": "https://raw.githubusercontent.com/jkboroff/crew-clock-firmware/main/firmware/1.0.3.bin",
-  "size": 1218608,
-  "sha256": "6e920ee3fad6e76cc9136309d2def816bcbbd2422039f0107622c351db6d0941",
-  "sig": "MEUCIEHklOQtuejttXJXbt+Rr0Zh20s5GCMIGUc+IlEAJYhmAiEA+DSMGlsJ5emaf9WusP4RfDksAYtt8gFJLxyFklkRUXM="
+  "version": "1.0.4",
+  "url": "https://raw.githubusercontent.com/jkboroff/crew-clock-firmware/main/firmware/1.0.4.bin",
+  "size": 1219168,
+  "sha256": "f73ab601cadcb7d11761355bb1ad677d6c745fd6e0f6f34c726fa95c18f54572",
+  "sig": "MEYCIQDfLyYNTfMD7sc/+JIaQ6389meKau+6vYphB0zolVcVRQIhANhQ26iLQULRYZ4lqRBaTzo/3dxSd/ESxZGRv3o91xvr"
 }

@@ -1,6 +1,6 @@
 {
   "name": "Crew Countdown Clock",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "new_install_prompt_erase": false,
   "new_install_improv_wait_time": 0,
   "builds": [
@@ -8,7 +8,7 @@
       "chipFamily": "ESP32",
       "parts": [
         {
-          "path": "firmware/1.0.3-full.bin",
+          "path": "firmware/1.0.4-full.bin",
           "offset": 0
         }
       ]
